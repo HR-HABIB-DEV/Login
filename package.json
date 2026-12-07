@@ -1,0 +1,16 @@
+{
+  "name": "whatsapp-bot-login-system",
+  "version": "1.0.0",
+  "description": "WhatsApp Bot Pairing Code Login & Runner",
+  "main": "bot.js",
+  "scripts": {
+    "login": "node login-server.js",
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "express": "^4.19.2",
+    "fs-extra": "^11.2.0",
+    "pino": "^9.4.0"
+  }
+}
